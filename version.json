@@ -1,0 +1,16 @@
+{
+  "latestVersionCode": 4,
+  "versionName": "1.2.0",
+  "forceUpdate": false,
+  "apkUrl": "https://github.com/itbess92/kyu-downloader/releases/download/v1.2.0/kyu-downloader-v1.2.0.apk",
+  "notesAr": [
+    "إضافة نظام فحص التحديثات التلقائي (الاختياري والإجباري).",
+    "إضافة بنر إعلاني ذكي يدعم الصور المتحركة GIF والفيديو القصير MP4.",
+    "تحسينات عامة في الربط والأداء."
+  ],
+  "notesEn": [
+    "Added automatic in-app update checker (optional & forced).",
+    "Added smart ad banner supporting GIF & short MP4 videos.",
+    "General connectivity and performance improvements."
+  ]
+}
