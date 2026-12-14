@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "type": "demo_motion",
+  "mediaUrl": "https://raw.githubusercontent.com/itbess92/kyu-downloader/main/assets/ads/app-1797256265968-kyu-manafith-banner-728x90.gif",
+  "targetUrl": "https://kyu-downloader.example.com",
+  "htmlContent": "",
+  "titleAr": "مساحة بنر إعلاني ذكية داخل التطبيق",
+  "subtitleAr": "تدعم الصور المتحركة GIF والفيديو القصير MP4 وأكواد الشبكات"
+}
