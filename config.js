@@ -112,8 +112,8 @@ window.APP_CONFIG = {
   "ads": {
     "topBanner": {
       "enabled": true,
-      "type": "demo_motion",
-      "mediaUrl": "https://raw.githubusercontent.com/itbess92/kyu-downloader/main/assets/ads/web-1797256273523-kyu-manafith-banner-728x90.gif",
+      "type": "image",
+      "mediaUrl": "https://raw.githubusercontent.com/itbess92/kyu-downloader/main/assets/ads/web-1797256615713-kyu-manafith-banner-728x90.gif",
       "targetUrl": "#updates",
       "networkHtml": "",
       "title": {
